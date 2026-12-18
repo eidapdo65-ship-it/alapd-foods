@@ -6,42 +6,84 @@
 <title>العبد فودز | جملة مواد غذائية - البحيرة</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
-body{background:#FFF8F0;color:#333}
-header{background:#0B6E4F;color:#fff;padding:22px;text-align:center}
-header h1{font-size:32px}
-header p{margin-top:6px}
-.hero{background:#FFC107;padding:38px 20px;text-align:center}
-.hero h2{font-size:27px;margin-bottom:10px}
-.hero p{font-size:18px;margin-bottom:20px}
-.btn{display:inline-block;background:#0B6E4F;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px}
-.section{padding:30px 20px;max-width:850px;margin:auto}
-.section h3{text-align:center;font-size:24px;margin-bottom:20px;color:#0B6E4F}
-.card{background:#fff;border-radius:15px;padding:18px;margin-bottom:12px;box-shadow:0 2px 10px rgba(0,0,0,.08);display:flex;justify-content:space-between;align-items:center}
+body{background:#F6F7F9;color:#222}
+.top{background:#0B3D2E;color:#fff;padding:10px;text-align:center;font-size:14px}
+header{background:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.logo{font-size:24px;font-weight:900;color:#0B6E4F}
+.logo span{color:#F5A623}
+.call{background:#0B6E4F;color:#fff;padding:10px 18px;border-radius:25px;text-decoration:none;font-weight:bold}
+.hero{background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('1.jpg');background-size:cover;background-position:center;color:#fff;padding:60px 20px;text-align:center}
+.hero h1{font-size:34px;line-height:1.3}
+.hero h1 span{color:#FFC107}
+.hero p{margin:14px 0 22px;font-size:17px;opacity:.95}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:900;font-size:18px;box-shadow:0 5px 15px rgba(0,0,0,.25)}
+.btn2{display:inline-block;background:#fff;color:#0B3D2E;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:10px}
+.wrap{max-width:900px;margin:auto;padding:20px}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0}
+.badge{background:#fff;padding:10px 16px;border-radius:25px;font-weight:bold;box-shadow:0 2px 8px rgba(0,0,0,.06);font-size:14px}
+h2{font-size:24px;margin:28px 0 14px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+.card img{width:100%;height:140px;object-fit:cover}
+.card div{padding:14px}
 .card b{font-size:17px}
-.card span{color:#0B6E4F;font-weight:bold}
-.box{background:#fff;border:2px dashed #0B6E4F;border-radius:15px;padding:20px;text-align:center;margin-top:10px}
-.info{background:#222;color:#fff;text-align:center;padding:30px 20px}
-.info h3{color:#FFC107;margin-bottom:10px}
-footer{text-align:center;padding:15px;font-size:14px;color:#888}
+.card p{color:#666;font-size:14px;margin:5px 0 10px}
+.price{color:#0B6E4F;font-weight:900;font-size:16px}
+.list{background:#fff;border-radius:18px;padding:20px}
+.list div{padding:12px 0;border-bottom:1px solid #eee;display:flex;justify-content:space-between}
+.list div:last-child{border:none}
+.banner{background:#0B6E4F;color:#fff;border-radius:20px;padding:24px;text-align:center;margin-top:25px}
+.banner h3{font-size:22px;margin-bottom:8px}
+.info{background:#111;color:#fff;text-align:center;padding:30px 20px;margin-top:20px;border-radius:20px}
+footer{text-align:center;padding:16px;color:#888;font-size:13px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.hero h1{font-size:27px}}
 </style>
 </head>
 <body>
-<header>
-<h1>العبد فودز 🛒</h1>
-<p>Al Abd Foods | جملة مواد غذائية للمحلات والسوبر ماركت - البحيرة</p>
-</header>
+<div class="top">🚚 توصيل سريع لجميع مراكز البحيرة - أسعار جملة للتجار فقط</div>
+<header><div class="logo">العبد <span>فودز 🛒</span></div><a class="call" href="tel:01022070372">📞 اتصل بينا</a></header>
+
 <div class="hero">
-<h2>تاجر؟ خد بسعر الجملة من المصدر</h2>
-<p>توريد يومي للمحلات في البحيرة والمراكز اللي جنبها - أسعار جملة حقيقية وكميات كبيرة</p>
-<a class="btn" href="https://wa.me/201022070372">اطلب قايمة الأسعار على واتساب 📲</a>
+<h1>جملة مواد غذائية<br><span>بسعر المصنع للتجار</span></h1>
+<p>لو عندك محل، سوبر ماركت، أو كشك، هنورّدلك كل بضاعتك لحد عندك وبأرخص سعر في البحيرة</p>
+<a class="btn" href="https://wa.me/201022070372">💬 اطلب قايمة الأسعار على واتساب</a><br>
+<a class="btn2" href="tel:01022070372">📞 01022070372</a>
 </div>
-<div class="section">
-<h3>📦 أصناف الجملة المتوفرة</h3>
-<div class="card"><b>أرز - سكر - مكرونة</b><span>سعر جملة</span></div>
-<div class="card"><b>زيت - سمن - صلصة</b><span>سعر جملة</span></div>
-<div class="card"><b>شاي - قهوة - مشروبات</b><span>سعر جملة</span></div>
-<div class="card"><b>معلبات - تونة - جبن</b><span>سعر جملة</span></div>
-<div class="card"><b>منظفات - ورقيات</b><span>سعر جملة</span></div>
-<div class="card"><b>بسكويت - شيبسي - حلويات</b><span>سعر جملة</span></div>
-<div class="box">
-<b
+
+<div class="wrap">
+<div class="badges"><span class="badge">✅ توصيل لحد المحل</span><span class="badge">✅ أسعار جملة حقيقية</span><span class="badge">✅ بضاعة متوفرة يومياً</span></div>
+
+<h2>🔥 عروض وأصناف الجملة</h2>
+<div class="grid">
+<div class="card"><img src="1.jpg"><div><b>بضاعة جملة كاملة</b><p>رز - سكر - مكرونة - زيت - سمن</p><span class="price">سعر جملة للتجار</span></div></div>
+<div class="card"><img src="2.jpg"><div><b>بيبسي وكانزات 🥤</b><p>بيبسي - كولا - عصاير - مياه معدنية</p><span class="price">سعر جملة للتجار</span></div></div>
+<div class="card"><img src="3.jpg"><div><b>شيبسي وبسكوت وحلويات 🍫</b><p>كل أنواع التسالي والشيبسي للكشك والمحل</p><span class="price">سعر جملة للتجار</span></div></div>
+<div class="card"><img src="1.jpg"><div><b>معلبات وشاي وقهوة</b><p>تونة - صلصة - جبن - شاي - قهوة</p><span class="price">سعر جملة للتجار</span></div></div>
+</div>
+
+<h2>📦 قايمة الأصناف</h2>
+<div class="list">
+<div><b>أرز - سكر - مكرونة</b><span>متوفر</span></div>
+<div><b>زيت - سمن - صلصة</b><span>متوفر</span></div>
+<div><b>بيبسي - عصير - مياه</b><span>متوفر</span></div>
+<div><b>شيبسي - بسكوت - حلويات</b><span>متوفر</span></div>
+<div><b>شاي - قهوة - معلبات</b><span>متوفر</span></div>
+<div><b>منظفات - ورقيات</b><span>متوفر</span></div>
+</div>
+
+<div class="banner">
+<h3>عايز تعرف الأسعار؟</h3>
+<p>الأسعار بتتغير كل يوم، ابعت على واتساب وهنبعتلك قايمة الأسعار بتاعة النهارده على طول</p><br>
+<a class="btn" href="https://wa.me/201022070372">ابعت على واتساب دلوقتي 📲</a>
+</div>
+
+<div class="info">
+<h3 style="color:#FFC107">📍 العبد فودز - البحيرة</h3>
+<p style="margin-top:10px">دمنهور - البحيرة - توصيل لجميع المراكز</p>
+<p style="margin-top:8px">🕐 من 8 الصبح لـ 11 بالليل</p>
+<p style="margin-top:8px">📞 01022070372</p>
+</div>
+</div>
+<footer>© 2026 العبد فودز - Al Abd Foods | جملة مواد غذائية - البحيرة ❤️</footer>
+</body>
+</html>
